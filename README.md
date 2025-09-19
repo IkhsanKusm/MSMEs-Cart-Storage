@@ -22,7 +22,7 @@ Backend API untuk sistem manajemen penitipan gerobak dagang dengan pembayaran bu
 
 ## 📋 Requirement
 
-- JDK 21 atau更高
+- JDK 21
 - Maven 3.6+
 - MySQL 8.0+
 
@@ -32,12 +32,17 @@ Backend API untuk sistem manajemen penitipan gerobak dagang dengan pembayaran bu
    ```bash
    git clone https://gitlab.com/username-anda/titip-gerobak-api.git
    cd titip-gerobak-api
+ 
+2. **CREATE DATABASE** 
+   ```bash
+   db_gerobak_titip;
 
+3. **Application.Properties**
+   ```bash
+   spring.datasource.url=jdbc:mysql://localhost:3306/db_gerobak_titip
+   spring.datasource.username=root
+   spring.datasource.password=password-anda
 
-CREATE DATABASE db_gerobak_titip;
-
-spring.datasource.url=jdbc:mysql://localhost:3306/db_gerobak_titip
-spring.datasource.username=root
-spring.datasource.password=password-anda
-
-mvn spring-boot:run
+4. **Run Maven Program**
+   ```bash
+   mvn spring-boot:run
